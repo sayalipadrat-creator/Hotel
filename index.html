@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Velvet Bean | Artisan Cafe</title>
+    <meta name="description" content="Savor the finest brews and artisanal bites at The Velvet Bean Cafe. From creamy cold coffees to crispy loaded fries.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="menu-header">
+        <div class="header-top">
+            <h1 class="hotel-name">The Velvet Bean</h1>
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="menuSearch" placeholder="Search for coffee or snacks...">
+            </div>
+        </div>
+        <nav class="categories">
+            <button class="category-btn active" data-category="all">Full Menu</button>
+            <button class="category-btn" data-category="cold-brews">Cold Brews & Coffee</button>
+            <button class="category-btn" data-category="fries">Fries & Sides</button>
+            <button class="category-btn" data-category="sandwiches">Sandwiches & Bites</button>
+            <button class="category-btn" data-category="desserts">Sweet Cravings</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Brewed to Perfection</h2>
+            <p>Your neighborhood escape for the best handcrafted coffee and freshly prepared snacks.</p>
+        </section>
+
+        <section class="menu-section">
+            <!-- Cold Brews -->
+            <h2 class="section-title">Cold Brews & Iced Coffees</h2>
+            <div class="menu-grid">
+                <article class="menu-item" data-category="cold-brews">
+                    <div class="item-img-container">
+                        <img src="cold_coffee.png" alt="Classic Cold Coffee" class="item-img">
+                        <span class="item-tag">Bestseller</span>
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Classic Cold Coffee</h3>
+                            <span class="price">$5.50</span>
+                        </div>
+                        <p>Our signature blend, double-shot espresso, creamy milk, and a hint of vanilla ice cream.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="cold-brews">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Hazelnut Frappe" class="item-img">
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Hazelnut Frappe</h3>
+                            <span class="price">$6.25</span>
+                        </div>
+                        <p>Blended espresso with roasted hazelnut syrup, topped with whipped cream and caramel.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="cold-brews">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Nitro Cold Brew" class="item-img">
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Nitro Cold Brew</h3>
+                            <span class="price">$5.00</span>
+                        </div>
+                        <p>Velvety smooth cold brew infused with nitrogen for a naturally creamy head.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Fries & Sides -->
+            <h2 class="section-title">Fries & Crispy Sides</h2>
+            <div class="menu-grid">
+                <article class="menu-item" data-category="fries">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Peri-Peri Fries" class="item-img">
+                        <span class="item-tag">Spicy</span>
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Peri-Peri Fries</h3>
+                            <span class="price">$4.50</span>
+                        </div>
+                        <p>Crispy golden fries tossed in our signature African bird's eye chili spice mix.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="fries">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Cheesy Loaded Fries" class="item-img">
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Cheesy Loaded Fries</h3>
+                            <span class="price">$6.50</span>
+                        </div>
+                        <p>Topped with molten cheddar, jalapeños, olives, and a drizzle of ranch dressing.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="fries">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Classic Salted Fries" class="item-img">
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Classic Salted Fries</h3>
+                            <span class="price">$3.50</span>
+                        </div>
+                        <p>Simple, classic, and perfectly salted. The ultimate companion to any drink.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Sandwiches -->
+            <h2 class="section-title">Sandwiches & Bites</h2>
+            <div class="menu-grid">
+                <article class="menu-item" data-category="sandwiches">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Grilled Cheese" class="item-img">
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Ultimate Grilled Cheese</h3>
+                            <span class="price">$7.50</span>
+                        </div>
+                        <p>Three-cheese blend on sourdough, grilled with herb butter until perfectly golden.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="sandwiches">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1541288097308-7b8e3f58c4c6?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Avocado Toast" class="item-img">
+                        <span class="item-tag">Healthy</span>
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Avocado Smash</h3>
+                            <span class="price">$9.00</span>
+                        </div>
+                        <p>Crushed avocado, feta cheese, chili flakes, and a poached egg on multigrain toast.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Desserts -->
+            <h2 class="section-title">Sweet Cravings</h2>
+            <div class="menu-grid">
+                <article class="menu-item" data-category="desserts">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1564355808539-22fda35bed7e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Choco Lava" class="item-img">
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>Gooey Choco Lava</h3>
+                            <span class="price">$6.00</span>
+                        </div>
+                        <p>Warm chocolate cake with a molten center, served with a scoop of vanilla bean ice cream.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="desserts">
+                    <div class="item-img-container">
+                        <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Blueberry Cheesecake" class="item-img">
+                    </div>
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h3>NY Cheesecake</h3>
+                            <span class="price">$7.50</span>
+                        </div>
+                        <p>Classic creamy New York style cheesecake with a fresh blueberry compote topping.</p>
+                        <button class="add-btn">Add to Tray</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 4rem 5%; text-align: center; border-top: 1px solid var(--glass-border); background: var(--cafe-espresso);">
+        <p class="hotel-name" style="font-size: 1.5rem; color: var(--primary-accent);">The Velvet Bean Cafe</p>
+        <p style="opacity: 0.5; margin-top: 1rem;">Open Daily 8:00 AM - 10:00 PM | Free WiFi for all guests</p>
+        <div style="margin-top: 2rem; font-size: 1.5rem; display: flex; justify-content: center; gap: 2rem; color: var(--primary-accent);">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
